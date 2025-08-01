@@ -6,12 +6,12 @@ export default function ProfileHeader({ className }: { className?: string }) {
   return (
     <header className={cn('w-full min-h-screen flex flex-col justify-center fade-in-section opacity-0', className)}>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center max-w-7xl mx-auto p-4 sm:p-6 md:p-8">
-        <div className="flex justify-center md:justify-start">
+        <div className="flex justify-center md:justify-end">
           <Image
             src="https://i.postimg.cc/nV5V0tMS/IMG20250801091632-01.jpg"
             alt="Nasim Parvez"
-            width={128}
-            height={128}
+            width={160}
+            height={160}
             className="rounded-full border-4 border-card shadow-lg"
             data-ai-hint="man portrait"
           />
@@ -21,7 +21,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
             NASIM PARVEZ
           </h1>
           <p className="mt-2 text-lg text-muted-foreground">
-            Software Engineer, The Pro IT Haven, Bangladesh
+            Software Engineer
           </p>
           <a href="#contact">
             <Button className="mt-4">Contact Me</Button>
