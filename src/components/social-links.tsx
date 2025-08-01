@@ -53,7 +53,7 @@ export default function SocialLinks({ className }: { className?: string }) {
         </a>
       </div>
       <p className="mt-4 text-center text-sm text-muted-foreground">
-        © {year || new Date().getFullYear()} Alex Doe. All rights reserved.
+        © {year || new Date().getFullYear()} Nasim Parvez. All rights reserved.
       </p>
     </footer>
   );

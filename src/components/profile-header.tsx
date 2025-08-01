@@ -11,7 +11,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
     >
       <Image
         src="https://placehold.co/128x128.png"
-        alt="Alex Doe"
+        alt="Nasim Parvez"
         width={128}
         height={128}
         className="rounded-full border-4 border-card shadow-lg"
@@ -19,7 +19,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
       />
       <div>
         <h1 className="text-4xl font-bold font-headline text-foreground md:text-5xl">
-          Alex Doe
+          Nasim Parvez
         </h1>
         <p className="mt-2 text-lg text-muted-foreground">
           Creative Technologist & AI Enthusiast
