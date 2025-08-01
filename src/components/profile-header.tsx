@@ -24,7 +24,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
           NASIM PARVEZ
         </h1>
         <p className="mt-2 text-lg text-muted-foreground">
-          Creative Technologist & AI Enthusiast
+          Software Engineer, Tiger IT Bangladesh Ltd.
         </p>
       </div>
     </header>
