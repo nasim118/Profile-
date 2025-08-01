@@ -22,7 +22,15 @@ const WhatsAppIcon = () => (
   </svg>
 );
 
-export default function SocialLinks({ className }: { className?: string }) {
+export default function SocialLinks({
+  className,
+  style,
+  showCopyright = false,
+}: {
+  className?: string;
+  style?: React.CSSProperties;
+  showCopyright?: boolean;
+}) {
   const [year, setYear] = useState<number | null>(null);
 
   useEffect(() => {
@@ -30,7 +38,7 @@ export default function SocialLinks({ className }: { className?: string }) {
   }, []);
 
   return (
-    <footer className={cn('w-full border-t border-border py-6', className)}>
+    <footer className={cn('flex flex-col items-center', className)} style={style}>
       <div className="flex items-center justify-center gap-4">
         <a
           href="https://wa.me/01972881764"
@@ -53,9 +61,11 @@ export default function SocialLinks({ className }: { className?: string }) {
           </Button>
         </a>
       </div>
-      <p className="mt-4 text-center text-sm text-muted-foreground">
-        © {year || new Date().getFullYear()} Nasim Parvez. All rights reserved.
-      </p>
+      {showCopyright && (
+        <p className="mt-4 text-center text-sm text-muted-foreground">
+          © {year || new Date().getFullYear()} Nasim Parvez. All rights reserved.
+        </p>
+      )}
     </footer>
   );
 }
