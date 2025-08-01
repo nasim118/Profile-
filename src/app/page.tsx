@@ -35,47 +35,51 @@ export default function Home() {
       />
       <div className="w-full p-4 sm:p-6 md:p-8 max-w-7xl mx-auto">
         <main className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
-          <div
-            className="md:col-span-2 fade-in-section opacity-0"
-            style={{ animationDelay: '0.2s' }}
-          >
-            <BioSection />
+          <div className="flex flex-col gap-8">
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.2s' }}
+            >
+              <BioSection />
+            </div>
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.4s' }}
+            >
+              <ExperienceTimeline />
+            </div>
           </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.3s' }}
-          >
-            <SkillsShowcase />
-          </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.4s' }}
-          >
-            <ExperienceTimeline />
-          </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.5s' }}
-          >
-            <Section1 />
-          </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.6s' }}
-          >
-            <Section2 />
-          </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.7s' }}
-          >
-            <Section3 />
-          </div>
-          <div
-            className="fade-in-section opacity-0"
-            style={{ animationDelay: '0.8s' }}
-          >
-            <Section4 />
+          <div className="flex flex-col gap-8">
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.3s' }}
+            >
+              <SkillsShowcase />
+            </div>
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.5s' }}
+            >
+              <Section1 />
+            </div>
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.6s' }}
+            >
+              <Section2 />
+            </div>
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.7s' }}
+            >
+              <Section3 />
+            </div>
+            <div
+              className="fade-in-section opacity-0"
+              style={{ animationDelay: '0.8s' }}
+            >
+              <Section4 />
+            </div>
           </div>
         </main>
         <SocialLinks
