@@ -4,7 +4,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import BiographyImprover from '@/components/biography-improver';
 import { cn } from '@/lib/utils';
 
 export default function BioSection({ className }: { className?: string }) {
@@ -17,7 +16,6 @@ export default function BioSection({ className }: { className?: string }) {
       </CardHeader>
       <CardContent className="space-y-6">
         <p className="text-lg leading-relaxed">{initialBio}</p>
-        <BiographyImprover initialBiography={initialBio} />
       </CardContent>
     </Card>
   );
