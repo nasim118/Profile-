@@ -11,11 +11,11 @@ import SocialLinks from '@/components/social-links';
 export default function Home() {
   return (
     <div className="flex flex-col items-center justify-start min-h-screen bg-background text-foreground">
+      <ProfileHeader
+        className="w-full min-h-screen flex flex-col justify-center fade-in-section opacity-0"
+        style={{ animationDelay: '0.1s' }}
+      />
       <div className="w-full p-4 sm:p-6 md:p-8">
-        <ProfileHeader
-          className="fade-in-section opacity-0"
-          style={{ animationDelay: '0.1s' }}
-        />
         <main className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
           <div
             className="md:col-span-2 fade-in-section opacity-0"
