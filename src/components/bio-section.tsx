@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils';
 
 export default function BioSection({ className }: { className?: string }) {
   const initialBio =
-    "Alegreya is a beautiful and versatile serif font, perfect for body text and headlines. It brings a classic, yet fresh feel to any design. Here, I'm experimenting with its capabilities on a personal portfolio page, enhanced with a touch of AI magic to refine and bloom my professional story.";
+    "I'm Nasim Parvez, a software engineer with a passion for creating beautiful and functional web experiences. This portfolio is a space for me to experiment with new technologies and showcase my work, including a touch of AI magic to refine and bloom my professional story.";
   return (
     <Card className={cn('shadow-lg', className)}>
       <CardHeader>
