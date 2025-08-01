@@ -10,7 +10,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
       )}
     >
       <Image
-        src="https://placehold.co/128x128.png"
+        src="https://i.postimg.cc/nV5V0tMS/IMG20250801091632-01.jpg"
         alt="Nasim Parvez"
         width={128}
         height={128}
