@@ -15,7 +15,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
         width={128}
         height={128}
         className="rounded-full border-4 border-card shadow-lg"
-        data-ai-hint="profile picture"
+        data-ai-hint="man portrait"
       />
       <div>
         <h1 className="text-4xl font-bold font-headline text-foreground md:text-5xl">
