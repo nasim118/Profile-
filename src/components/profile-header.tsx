@@ -5,7 +5,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
   return (
     <header
       className={cn(
-        'flex flex-col items-center gap-6 text-center md:flex-row md:text-left',
+        'flex flex-col items-start gap-6 text-left md:flex-row md:items-center',
         className
       )}
     >
