@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
-import { Phone } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const WhatsAppIcon = () => (
@@ -40,6 +40,16 @@ export default function SocialLinks({ className }: { className?: string }) {
           <Button variant="ghost" size="icon">
             <WhatsAppIcon />
             <span className="sr-only">WhatsApp</span>
+          </Button>
+        </a>
+        <a
+          href="mailto:nasimparvez80@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Button variant="ghost" size="icon">
+            <Mail />
+            <span className="sr-only">Email</span>
           </Button>
         </a>
       </div>
