@@ -10,8 +10,8 @@ import SocialLinks from '@/components/social-links';
 
 export default function Home() {
   return (
-    <div className="flex flex-col items-start justify-start min-h-screen bg-background text-foreground p-4 sm:p-6 md:p-8">
-      <div className="w-full max-w-4xl">
+    <div className="flex flex-col items-center justify-start min-h-screen bg-background text-foreground p-4 sm:p-6 md:p-8">
+      <div className="w-full">
         <ProfileHeader
           className="fade-in-section opacity-0"
           style={{ animationDelay: '0.1s' }}
