@@ -38,7 +38,7 @@ export default function SocialLinks({
   }, []);
 
   return (
-    <footer className={cn('flex flex-col items-center', className)} style={style}>
+    <footer id="contact" className={cn('flex flex-col items-center', className)} style={style}>
       <div className="flex items-center justify-center gap-4">
         <a
           href="https://wa.me/01972881764"
