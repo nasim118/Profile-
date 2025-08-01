@@ -3,13 +3,8 @@ import { cn } from '@/lib/utils';
 
 export default function ProfileHeader({ className }: { className?: string }) {
   return (
-    <header
-      className={cn(
-        'flex items-center gap-6 text-left',
-        className
-      )}
-    >
-      <div className="flex-shrink-0">
+    <header className={cn('grid grid-cols-1 md:grid-cols-2 gap-8 items-center', className)}>
+      <div className="flex justify-center md:justify-start">
         <Image
           src="https://i.postimg.cc/nV5V0tMS/IMG20250801091632-01.jpg"
           alt="Nasim Parvez"
@@ -19,7 +14,7 @@ export default function ProfileHeader({ className }: { className?: string }) {
           data-ai-hint="man portrait"
         />
       </div>
-      <div>
+      <div className="text-center md:text-left">
         <h1 className="text-4xl font-bold font-headline text-foreground md:text-5xl">
           NASIM PARVEZ
         </h1>
