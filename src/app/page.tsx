@@ -1,9 +1,12 @@
 import BioSection from '@/components/bio-section';
 import ExperienceTimeline from '@/components/experience-timeline';
 import ProfileHeader from '@/components/profile-header';
+import Section1 from '@/components/section1';
+import Section2 from '@/components/section2';
+import Section3 from '@/components/section3';
+import Section4 from '@/components/section4';
 import SkillsShowcase from '@/components/skills-showcase';
 import SocialLinks from '@/components/social-links';
-import { cn } from '@/lib/utils';
 
 export default function Home() {
   return (
@@ -13,23 +16,53 @@ export default function Home() {
           className="fade-in-section opacity-0"
           style={{ animationDelay: '0.1s' }}
         />
-        <main className="space-y-12 mt-12">
-          <BioSection
-            className="fade-in-section opacity-0"
+        <main className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+          <div
+            className="md:col-span-2 fade-in-section opacity-0"
             style={{ animationDelay: '0.2s' }}
-          />
-          <SkillsShowcase
+          >
+            <BioSection />
+          </div>
+          <div
             className="fade-in-section opacity-0"
             style={{ animationDelay: '0.3s' }}
-          />
-          <ExperienceTimeline
+          >
+            <SkillsShowcase />
+          </div>
+          <div
             className="fade-in-section opacity-0"
             style={{ animationDelay: '0.4s' }}
-          />
+          >
+            <ExperienceTimeline />
+          </div>
+          <div
+            className="fade-in-section opacity-0"
+            style={{ animationDelay: '0.5s' }}
+          >
+            <Section1 />
+          </div>
+          <div
+            className="fade-in-section opacity-0"
+            style={{ animationDelay: '0.6s' }}
+          >
+            <Section2 />
+          </div>
+          <div
+            className="fade-in-section opacity-0"
+            style={{ animationDelay: '0.7s' }}
+          >
+            <Section3 />
+          </div>
+          <div
+            className="fade-in-section opacity-0"
+            style={{ animationDelay: '0.8s' }}
+          >
+            <Section4 />
+          </div>
         </main>
         <SocialLinks
           className="mt-12 fade-in-section opacity-0"
-          style={{ animationDelay: '0.5s' }}
+          style={{ animationDelay: '0.9s' }}
         />
       </div>
     </div>
